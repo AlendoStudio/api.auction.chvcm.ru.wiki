@@ -1,5 +1,3 @@
-# Docker
-
 You can run app in Docker containers. It is easier and faster if you will set up everything manually.
 
 > WARNING! Our Docker configuration only for using on local machine only for tests. For using Docker in production you should create your own configuration.
