@@ -23,7 +23,7 @@ Now you can connect to databases:
 
 ## Production
 
-> WARNING! This step also include [previous step](#db)
+> WARNING! This step also include [previous step](#db-only)
 
 Default behaviour:
 
