@@ -1,4 +1,4 @@
-### For developers
+### For developers :computer: 
 
-- [Docker](Docker)
-- [Testing](Testing)
+- [Docker](Docker) :whale2: 
+- [Testing](Testing) :beetle: 
