@@ -1,7 +1,7 @@
 ## Common
 
 - `Node.js` v8 LTS or v10
-- GNU/Linux distribution (but theoretically any OS that supports `Node.js`)
+- GNU/Linux distribution :penguin: (but theoretically any OS that supports `Node.js`)
 
 ## Build
 
