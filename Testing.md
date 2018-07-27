@@ -1,7 +1,7 @@
 # In God we trust the rest we test
 
-1. Install databases from [Docker](Docker#db-only)
-2. Use this environment variables for test (<kbd>CTRL+C</kbd>/<kbd>CTRL+V</kbd> below text in your `.env` file):
+1. See [[requirements]] to tests (you can install databases from [[Docker]])
+2. Use this environment variables for tests (<kbd>CTRL+C</kbd>/<kbd>CTRL+V</kbd> below text in your `.env` file):
 
 ```bash
 # Node.js
