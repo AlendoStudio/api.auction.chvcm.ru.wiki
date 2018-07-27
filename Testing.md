@@ -3,7 +3,7 @@
 1. See [[requirements]] to tests (you can install databases from [[Docker]])
 2. Use this environment variables for tests (<kbd>CTRL+C</kbd>/<kbd>CTRL+V</kbd> below text in your `.env` file):
 
-```dotenv
+```bash
 # Node.js
 NODE_ENV=staging
 # @alendo/recaptcha
