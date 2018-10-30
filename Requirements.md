@@ -1,6 +1,6 @@
 ## Common
 
-- `Node.js` v8 LTS or v10
+- `Node.js` v10 LTS or v11
 - GNU/Linux distribution :penguin: (but theoretically any OS that supports `Node.js`)
 
 ## Build
@@ -11,8 +11,8 @@
 
 ## Run for tests
 
-- `PostgreSQL` v10
-- `Redis` v4
+- `PostgreSQL` v10 or v11
+- `Redis` v4 or v5
 
 > See [[testing]] for more information.
 
