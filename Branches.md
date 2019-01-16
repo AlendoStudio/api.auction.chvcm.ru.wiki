@@ -4,7 +4,7 @@ Branch with latest features, not for production :man_cartwheeling:
 
 ## [Legacy](https://github.com/AlendoStudio/api.auction.chvcm.ru/tree/legacy)
 
-Production ready branch with legacy API v0 :older_man: 
+Branch with legacy API v0 :older_man: 
 
 ## [Freestyle](https://github.com/AlendoStudio/api.auction.chvcm.ru/tree/freestyle)
 
