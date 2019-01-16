@@ -1,6 +1,6 @@
 ## [Master](https://github.com/AlendoStudio/api.auction.chvcm.ru/tree/master)
 
-Branch with latest features, not for production :man_cartwheeling:
+Branch with latest features :man_cartwheeling:
 
 ## [Legacy](https://github.com/AlendoStudio/api.auction.chvcm.ru/tree/legacy)
 
