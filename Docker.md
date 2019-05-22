@@ -44,7 +44,7 @@ Now you can explore services:
 | Backend     | <http://localhost:8080> |
 | Mail Server | <http://localhost:8081> |
 
-### Configure mail server
+### Configure Mail Server
 
 Visit [Mail Server](http://localhost:8081) and apply following settings:
 
@@ -59,10 +59,10 @@ Hooray! Now you can create any [virtual domains](http://localhost:8081/admin/dom
 #### Test mail server
 
 ```bash
-docker-compose -f docker-compose.db.yml -f docker-compose.production.yml exec web yarn test-email --to "bender@ilovebender.com"
+docker-compose -f dc-db-dev.yml -f dc-dev.yml exec web yarn workspace @alendo/api.auction.chvcm.ru run test-email --to bender@ilovebender.com
 ```
 
-Bender should get message with Lorem Ipsum.
+Bender should get message with `Lorem Ipsum`.
 
 ### Apply all database migrations
 
