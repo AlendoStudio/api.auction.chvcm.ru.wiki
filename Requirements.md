@@ -12,5 +12,5 @@
 
 - `PostgreSQL` v10 or v11
 - `Redis` v4 or v5
-- AWS S3
+- AWS `S3`
 - `SMTP` server
