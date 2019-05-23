@@ -64,16 +64,22 @@ docker-compose -f dc-db-dev.yml -f dc-dev.yml exec web yarn workspace @alendo/ap
 
 Bender should get message with `Lorem Ipsum`.
 
-### Apply all database migrations
+### Create AWS S3 bucket
 
 ```bash
-docker-compose -f docker-compose.db.yml -f docker-compose.production.yml exec web yarn migrate
+docker-compose -f dc-db-dev.yml -f dc-dev.yml exec web yarn workspace @alendo/api.auction.chvcm.ru run mkbucket
+```
+
+### Create database from `schema-up.sql`
+
+```bash
+docker-compose -f dc-db-dev.yml -f dc-dev.yml exec web yarn workspace @alendo/api.auction.chvcm.ru run schemaup
 ```
 
 ### Register first administrator
 
 ```bash
-docker-compose -f docker-compose.db.yml -f docker-compose.production.yml exec web yarn mkadmin --email "bender@ilovebender.com" --name bender --phone +79123456789 --language "en"
+docker-compose -f dc-db-dev.yml -f dc-dev.yml exec web yarn workspace @alendo/api.auction.chvcm.ru run mkadmin --email bender@ilovebender.com --name bender --phone +79123456789 --language ru
 ```
 
 ## Cleanup
